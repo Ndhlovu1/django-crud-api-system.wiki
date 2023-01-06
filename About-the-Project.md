@@ -1,1 +1,1 @@
-# Hello, and welcome to our project wiki, we will help you to setup from scratch your very own django project with maximum ease
+###  Hello, and welcome to our project wiki, we will help you to setup from scratch your very own django project with maximum ease
